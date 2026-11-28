@@ -1,0 +1,27 @@
+{
+  "name": "com.madcat-vr.mad-attributes",
+  "displayName": "Mad Attributes",
+  "version": "1.0.0",
+  "unity": "2021.3",
+  "description": "Set of tools for extending Unity Inspector",
+  "keywords": [
+    "tools",
+    "inspector",
+    "attribute",
+    "drawer"
+  ],
+  "documentationUrl": "https://github.com/madcat-vr/pkg-mad-attributes",
+  "category": "tools",
+  "author": {
+    "name": "MadCat VR",
+    "email": "info@madcat-vr.com"
+  },
+  "samples": [
+    {
+      "displayName": "Attributes Overview",
+      "description": "Overview of the attributes available in the package.",
+      "path": "Samples~/AttributesOverview"
+    }
+  ],
+  "hideInEditor": false
+}
