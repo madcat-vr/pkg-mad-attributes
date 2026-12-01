@@ -20,8 +20,8 @@ namespace MadCat.MadAttributes
 
 #if UNITY_EDITOR && UNITY_6000_0_OR_NEWER
     [CustomPropertyDrawer(typeof(SlimArrayAttribute))]
-    #if UNITY_6000_7_OR_NEWER
-    [Unity.Scripting.LifecycleManagement.AutoStaticsCleanup]
+    #if UNITY_6000_5_OR_NEWER
+    [Unity.Scripting.LifecycleManagement.NoAutoStaticsCleanup]
     #endif
     public partial class SlimArrayDrawer : PropertyDrawer
     {

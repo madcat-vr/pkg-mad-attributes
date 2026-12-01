@@ -1,7 +1,7 @@
 {
   "name": "com.madcat-vr.mad-attributes",
   "displayName": "Mad Attributes",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "unity": "2021.3",
   "description": "Set of tools for extending Unity Inspector",
   "keywords": [
